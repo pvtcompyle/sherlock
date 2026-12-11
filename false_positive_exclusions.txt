@@ -5,7 +5,6 @@ Apple Developer
 Apple Discussions
 Archive.org
 Blogger
-BoardGameGeek
 Championat
 Chatujme.cz
 Codolio
@@ -17,7 +16,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
@@ -30,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
