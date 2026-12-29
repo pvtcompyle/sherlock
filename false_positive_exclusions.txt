@@ -3,17 +3,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
-Championat
 Chatujme.cz
+Codecademy
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackenProof (Hackers)
-HackerOne
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -32,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -42,7 +38,6 @@ authorSTREAM
 dailykos
 fixya
 hunting
-igromania
 interpals
 mercadolivre
 opennet
